@@ -1,0 +1,538 @@
+/* Reset */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* Layout */
+.app {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+/* Header */
+.header {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+  text-align: center;
+  padding: 15px;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+/* Main */
+.main {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f4f6f9;
+}
+
+/* Login Card */
+.login-card {
+  background: white;
+  padding: 40px;
+  border-radius: 12px;
+  width: 320px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+  text-align: center;
+}
+
+.login-card h2 {
+  margin-bottom: 10px;
+}
+
+.login-card p {
+  color: #666;
+  margin-bottom: 20px;
+}
+
+/* Input */
+.input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+
+/* Button */
+.button {
+  width: 100%;
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+  background: #667eea;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.button:hover {
+  background: #5563c1;
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  padding: 10px;
+  background: #eee;
+  font-size: 14px;
+}
+
+.task-list {
+  margin-top: 30px;
+  width: 100%;
+  max-width: 700px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+
+  position: relative;
+  z-index: 2;
+}
+
+.task-card {
+  background: rgba(255, 255, 255, 0.15);
+
+  backdrop-filter: blur(10px);
+
+  border-radius: 20px;
+
+  padding: 20px;
+
+  color: white;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  flex-wrap: wrap;
+
+  box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+
+  transition: 0.3s;
+
+  position: relative;
+  z-index: 5;
+
+  pointer-events: auto;
+
+  overflow: visible;
+}
+
+.task-card:hover {
+  transform: translateY(-5px);
+
+  box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+}
+
+.task-card h3 {
+  margin: 0;
+  color: #333;
+}
+
+.task-card p {
+  margin-top: 5px;
+  color: gray;
+}
+
+.delete-btn {
+  background: crimson;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.delete-btn:hover {
+  opacity: 0.8;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+
+  background: linear-gradient(
+    135deg,
+    #667eea,
+    #764ba2
+  );
+
+  min-height: 100vh;
+}
+
+h1 {
+  color: white;
+}
+
+input,
+select {
+  padding: 12px;
+
+  border-radius: 10px;
+
+  border: none;
+
+  outline: none;
+
+  margin-top: 10px;
+
+  position: relative;
+  z-index: 9999;
+
+  pointer-events: auto !important;
+}
+
+button {
+  padding: 12px 18px;
+
+  border: none;
+
+  border-radius: 10px;
+
+  cursor: pointer;
+
+  background: #4CAF50;
+
+  color: white;
+
+  font-weight: bold;
+
+  transition: 0.3s;
+
+  position: relative;
+  z-index: 99999;
+
+  pointer-events: auto !important;
+}
+
+button:hover {
+  opacity: 0.8;
+
+  transform: scale(1.05);
+}
+
+.delete-btn {
+  background: crimson;
+}
+
+.stats-container {
+  display: flex;
+  gap: 20px;
+
+  margin-top: 30px;
+}
+
+.stat-card {
+  flex: 1;
+
+  background: rgba(255,255,255,0.15);
+
+  backdrop-filter: blur(10px);
+
+  padding: 20px;
+
+  border-radius: 20px;
+
+  color: white;
+
+  text-align: center;
+
+  box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+}
+
+.progress-section {
+  margin-top: 30px;
+
+  color: white;
+}
+
+.progress-bar {
+  width: 100%;
+
+  height: 25px;
+
+  background: rgba(255,255,255,0.2);
+
+  border-radius: 20px;
+
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+
+  background: limegreen;
+
+  transition: 0.4s;
+}
+
+body.dark {
+
+  background:
+    linear-gradient(
+      135deg,
+      #0f172a,
+      #111827,
+      #1e293b
+    );
+
+  min-height: 100vh;
+
+}
+
+body.dark .task-card {
+
+  background: rgba(17,24,39,0.9);
+
+  border: 1px solid rgba(255,255,255,0.08);
+
+  box-shadow:
+    0 8px 32px rgba(0,0,0,0.4);
+
+  color: white;
+
+  backdrop-filter: blur(14px);
+
+}
+
+body.dark .stat-card {
+  background: rgba(31,41,55,0.7);
+}
+
+body.dark input,
+body.dark select {
+  background: #374151;
+
+  color: white;
+}
+
+body.dark h1,
+body.dark p,
+body.dark h2,
+body.dark h3 {
+  color: white;
+}
+
+/* 🔥 FIX BUTTON CLICK */
+
+.task-card,
+.task-card * {
+  pointer-events: auto !important;
+}
+
+.task-card {
+  position: relative;
+  z-index: 10;
+}
+
+button {
+  position: relative;
+  z-index: 99999;
+  pointer-events: auto !important;
+}
+
+.react-calendar {
+  position: relative;
+  z-index: 1;
+}
+
+.react-calendar button {
+  z-index: 1;
+}
+
+/* 🔥 FIX FLEX OVERLAY */
+.task-list {
+  position: relative;
+  z-index: 10;
+}
+
+/* 🔥 FIX GLASS EFFECT */
+.task-card::before,
+.task-card::after {
+  pointer-events: none;
+}
+
+/* 🔥 FIX SAVE BUTTON */
+.task-card div {
+  position: relative;
+  z-index: 99999;
+}
+
+.task-card input,
+.task-card button {
+  display: inline-block;
+}
+
+/* 🔥 FORCE CLICK */
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* 🔥 REMOVE OVERLAY BLOCK */
+.task-card::before {
+  content: none !important;
+}
+
+.task-card::after {
+  content: none !important;
+}
+
+/* 🔥 FINAL FIX */
+.task-card button:active {
+  transform: scale(0.98);
+}
+
+.task-card button:focus {
+  outline: none;
+}
+
+.task-card input:focus {
+  outline: none;
+}
+/* 🔥 SMOOTH DARK MODE */
+
+body,
+.task-card,
+.stat-card,
+input,
+select,
+button,
+.progress-bar,
+.progress-fill {
+  transition:
+    background 0.4s ease,
+    color 0.4s ease,
+    border 0.4s ease,
+    box-shadow 0.4s ease,
+    transform 0.3s ease;
+}
+body.dark input,
+body.dark select {
+
+  background: #1f2937;
+
+  color: white;
+
+  border: 1px solid #374151;
+
+}
+
+body.dark input::placeholder {
+
+  color: #9ca3af;
+
+}
+
+
+body.dark .delete-btn {
+
+  background: crimson;
+
+}
+/* 🔥 DARK MODE TEXT */
+
+body.dark .progress-section p,
+body.dark .stat-card p,
+body.dark .stat-card h2,
+body.dark .task-list p,
+body.dark .task-list h3,
+body.dark strong {
+
+  color: white !important;
+
+}
+
+/* 🔥 TASKS PER CATEGORY */
+
+body.dark .category-card {
+
+  background: rgba(17,24,39,0.9);
+
+  color: white;
+
+  border: 1px solid rgba(255,255,255,0.08);
+
+  box-shadow:
+    0 8px 32px rgba(0,0,0,0.4);
+
+}
+/* 🔥 LIGHT MODE FIX */
+
+.category-card {
+
+  color: #222 !important;
+
+}
+
+.category-card h3 {
+
+  color: #222 !important;
+
+}
+
+.category-card p {
+
+  color: #555 !important;
+
+}
+
+.progress-section p {
+
+  color: #222 !important;
+
+}
+
+/* 🔥 CHART CONTAINER */
+
+.recharts-wrapper {
+
+  color: #222 !important;
+
+}
+
+.recharts-legend-item-text {
+
+  color: #222 !important;
+
+}
+/* 🔥 CHART TITLE */
+
+.chart-title {
+
+  font-size: 32px;
+
+  font-weight: bold;
+
+  margin-bottom: 30px;
+
+  color: #222;
+
+}
+
+/* 🔥 DARK MODE */
+
+body.dark .chart-title {
+
+  color: white;
+
+}
+.chart-title {
+  font-weight: bold;
+}
+
+body.dark .chart-title {
+  color: white !important;
+}
+
+body:not(.dark) .chart-title {
+  color: #222 !important;
+}

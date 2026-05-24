@@ -1,0 +1,119 @@
+.react-calendar {
+  width: 100%;
+  border: none;
+  border-radius: 20px;
+  padding: 20px;
+  background: #ffffff;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+.react-calendar__tile {
+  position: relative;
+  height: 70px;
+  border-radius: 12px;
+  transition: 0.3s;
+}
+
+.react-calendar__tile:hover {
+  background: #e3f2fd;
+}
+
+.react-calendar__tile--active {
+  background: #1976d2 !important;
+  color: white;
+}
+
+.react-calendar__navigation button {
+  color: #1976d2;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.calendar-dot {
+  width: 8px;
+  height: 8px;
+  background: red;
+  border-radius: 50%;
+  margin: auto;
+  margin-top: 5px;
+}
+
+body.dark .react-calendar {
+  background: #1e1e1e;
+  color: white;
+}
+
+body.dark .react-calendar__tile:hover {
+  background: #333;
+}
+
+body.dark .react-calendar__navigation button {
+  color: #90caf9;
+}
+/* Phiên bản chuyên nghiệp và hiện đại */
+.calendar-task-count {
+  display: flex;             /* Sử dụng Flexbox để căn giữa nội dung */
+  justify-content: center;
+  align-items: center;
+  
+  font-size: 10px;           /* Giữ nguyên size nhưng làm sắc nét hơn */
+  font-weight: 700;          /* Độ đậm chuẩn cho label nhỏ */
+  letter-spacing: 0.02em;    /* Khoảng cách chữ giúp dễ đọc ở size nhỏ */
+  line-height: 1;            
+  
+  margin-top: 4px;           /* Tăng nhẹ khoảng cách để không bị dính vào ngày */
+  padding: 2px 4px;          /* Thêm chút không gian xung quanh số */
+  border-radius: 4px;        /* Bo góc nhẹ nếu ông muốn nó trông giống nhãn (tag) */
+  
+  color: #1976d2;
+  background-color: rgba(25, 118, 210, 0.08); /* Thêm nền nhẹ để làm nổi bật con số */
+  
+  transition: all 0.2s ease-in-out; /* Hiệu ứng đổi màu mượt khi sang Dark Mode */
+  pointer-events: none;      /* Tránh việc click nhầm vào số lượng task thay vì ngày */
+}
+
+/* Tối ưu cho Dark Mode */
+body.dark .calendar-task-count {
+  color: #90caf9;
+  background-color: rgba(144, 202, 249, 0.15); /* Nền sáng nhẹ trên nền tối */
+}
+.calendar-task-preview {
+  margin-top: 4px;
+  font-size: 9px;
+  background: linear-gradient(
+    135deg,
+    #4f46e5,
+    #7c3aed
+  );
+
+  color: white;
+  padding: 2px 4px;
+  border-radius: 6px;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.calendar-task-preview.high {
+  background: linear-gradient(
+    135deg,
+    #ef4444,
+    #dc2626
+  );
+}
+
+.calendar-task-preview.medium {
+  background: linear-gradient(
+    135deg,
+    #f59e0b,
+    #d97706
+  );
+}
+
+.calendar-task-preview.low {
+  background: linear-gradient(
+    135deg,
+    #10b981,
+    #059669
+  );
+}
